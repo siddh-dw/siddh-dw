@@ -6,48 +6,19 @@ Con **más de 10 años de experiencia profesional** construyendo soluciones de s
 
 ### 🚀 Stack Tecnológico
 
-#### **Backend & Cloud**
-![.NET](https://shields.io)
-![C#](https://shields.io)
-![Python](https://shields.io)
-![FastAPI](https://shields.io)
-![Java](https://shields.io)
-![Spring Boot](https://shields.io)
-![AWS](https://shields.io)
-![GraphQL](https://shields.io)
-
-#### **Bases de Datos & BaaS**
-![SQL Server](https://shields.io)
-![PostgreSQL](https://shields.io)
-![Supabase](https://shields.io)
-![DynamoDB](https://shields.io)
-![Redis](https://shields.io)
-![MongoDB](https://shields.io)
-
-#### **Frontend, Móvil & Escritorio**
-![Angular](https://shields.io)
-![Kotlin](https://shields.io)
-![PHP](https://shields.io)
-![Laravel](https://shields.io)
-
-#### **Seguridad, Observabilidad & Metodologías**
-![Dynatrace](https://shields.io)
-![Snyk](https://shields.io)
-* **AppSec & Calidad:** Checkmarx, Snyk y monitoreo avanzado con Dynatrace.
-* **Metodologías:** Desarrollo guiado por especificaciones (*Spec-Driven Development*).
+* **Backend & Cloud:** `.NET (C#)` • `Python (FastAPI)` • `Java (Spring Boot)` • `AWS` • `RESTful APIs` • `GraphQL`
+* **Bases de Datos & BaaS:** `SQL Server` • `PostgreSQL` • `Supabase` • `DynamoDB` • `Redis` • `MongoDB`
+* **Frontend, Móvil & Escritorio:** `Angular` • `Kotlin` • `PHP / Laravel` • `WPF / WinForms` • `Harbour`
+* **Seguridad, Observabilidad & Metodologías:** `Dynatrace` • `Snyk` • `Checkmarx` • `Spec-Driven Development`
 
 ---
 
 ### 🌐 Proyectos Destacados en Producción
 
 * **[KeyArtPro](https://keyart.pro)** — *Plataforma gamificada de mecanografía y certificación digital.*
-  
-  ![React](https://shields.io)
-  ![Supabase](https://shields.io)
-  ![PostgreSQL](https://shields.io)
-
+  * **Stack:** `React` • `Supabase` • `PostgreSQL`
   * **Descripción:** Aplicación web interactiva diseñada para enseñar mecanografía desde cero a través de 4 fases y 20 niveles progresivos con métricas de velocidad (WPM) y precisión en tiempo real.
-  * **Arquitectura y funcionalidades:** Desarrollada con **React** en el frontend y **Supabase** (PostgreSQL y autenticación) en el backend. Incluye persistencia de progreso local sin registro obligatorio, gestión de cuentas de usuario, pasarela de pagos integrada (*checkout* en vivo) y generación automatizada de diplomas imprimibles con validación mediante código QR.
+  * **Arquitectura y funcionalidades:** Desarrollada con React en el frontend y Supabase (PostgreSQL y autenticación) en el backend. Incluye persistencia de progreso local sin registro obligatorio, gestión de cuentas de usuario, pasarela de pagos integrada (*checkout* en vivo) y generación automatizada de diplomas imprimibles con validación mediante código QR.
   * *Nota: El código fuente se mantiene en repositorio privado por propiedad intelectual, pero su arquitectura y decisiones técnicas están disponibles para revisión durante entrevistas.*
 
 ---
